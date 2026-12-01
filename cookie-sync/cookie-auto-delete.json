@@ -1,7 +1,7 @@
 {
   "app": "cookie-auto-delete",
   "format": 1,
-  "updatedAt": 1795590978541,
+  "updatedAt": 1796116034160,
   "whitelist": [
     "google.com",
     "baidu.com",
@@ -64,7 +64,8 @@
     "chat.deepseek.com",
     "kimi.com",
     "doubao.com",
-    "live.com"
+    "live.com",
+    "linux.do"
   ],
   "blacklist": [],
   "settings": {
