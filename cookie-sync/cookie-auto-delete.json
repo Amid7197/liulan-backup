@@ -1,7 +1,7 @@
 {
   "app": "cookie-auto-delete",
   "format": 1,
-  "updatedAt": 1798532904074,
+  "updatedAt": 1798533102556,
   "whitelist": [
     "google.com",
     "youtube.com",
@@ -71,7 +71,8 @@
     "live.com",
     "linux.do",
     "alicesw.com",
-    "/(^|\\.)sxsy\\d+\\.com$/"
+    "/(^|\\.)sxsy\\d+\\.com$/",
+    "/(^|\\.)(google[a-z]*|youtube|gstatic)\\./"
   ],
   "blacklist": [],
   "settings": {
