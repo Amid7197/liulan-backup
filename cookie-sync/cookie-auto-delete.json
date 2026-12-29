@@ -1,9 +1,13 @@
 {
   "app": "cookie-auto-delete",
   "format": 1,
-  "updatedAt": 1796258907105,
+  "updatedAt": 1798532904074,
   "whitelist": [
     "google.com",
+    "youtube.com",
+    "googleapis.com",
+    "googleusercontent.com",
+    "openai.com",
     "baidu.com",
     "bbs.nga.cn",
     "zhihu.com",
@@ -65,7 +69,9 @@
     "kimi.com",
     "doubao.com",
     "live.com",
-    "linux.do"
+    "linux.do",
+    "alicesw.com",
+    "/(^|\\.)sxsy\\d+\\.com$/"
   ],
   "blacklist": [],
   "settings": {
